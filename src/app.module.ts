@@ -46,7 +46,7 @@ import { PhotosModule } from './photos/photos.module';
         database: configService.get<string>('DB_DATABASE'),
         autoLoadEntities: true,
         ssl: configService.get<string>('DB_SSL', 'false') === 'true',
-        synchronize: true,
+        synchronize: false,
       }),
     }),
   ],
